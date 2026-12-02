@@ -2,7 +2,7 @@
 pasw=input("Enter password:")
 containisupper=False
 containislower=False
-containindigit=0
+containisdigit=0
 for ch in pasw:
     if ch.isupper():
         containisupper=True
